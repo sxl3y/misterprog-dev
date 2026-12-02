@@ -14,13 +14,9 @@
 
 ## **⚡ Recent Activity**
 <!--RECENT_ACTIVITY:start-->
-1. 🤝 Became collaborator on [Ibrahim044653/Projet-Garantie](https://github.com/Ibrahim044653/Projet-Garantie)<br>
-2. 🤝 Became collaborator on [Ibrahim044653/Garantie](https://github.com/Ibrahim044653/Garantie)<br>
-3. 🤝 Became collaborator on [Ibrahim044653/GestionDesEcoles](https://github.com/Ibrahim044653/GestionDesEcoles)<br>
-4. 🤝 Became collaborator on [Ibrahim044653/materiaux-construction](https://github.com/Ibrahim044653/materiaux-construction)<br>
 <!--RECENT_ACTIVITY:end-->
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Tuesday, December 1st, 2026, 2:27:28 PM
+Last Updated: Wednesday, December 2nd, 2026, 8:14:31 PM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!---
